@@ -1,0 +1,93 @@
+name: "Cardfight!! Vanguard"
+description: "A battle aid for adding boosts and counting shield in Standard."
+bgg_id: 96765
+enabled: true
+version: 1.0
+text_type: markdown
+credits: "[VG Counter](https://vg-fight-table.rizen-mastun-8434.chatgpt.site/) (unofficial player tool)"
+sections:
+  - name: "How much shield?"
+    text: |
+      **Ties hit.** Choose the attack power you want to stop, including any
+      drive triggers you want to cover. Choose your defender's power before
+      adding shield.
+
+      The lists give the **total shield** needed in steps of 5,000. Count any
+      shield already guarding this unit toward that total. These examples
+      assume a normal battle without effects that change how a hit is decided.
+    sections:
+      - name: "Defender at 13,000"
+        text: |
+          Final attack → total shield
+
+          * Below 13,000 → **0**
+          * 13,000–17,999 → **5,000**
+          * 18,000–22,999 → **10,000**
+          * 23,000–27,999 → **15,000**
+          * 28,000–32,999 → **20,000**
+          * 33,000–37,999 → **25,000**
+          * 38,000–42,999 → **30,000**
+          * 43,000–47,999 → **35,000**
+          * 48,000–52,999 → **40,000**
+          * 53,000–57,999 → **45,000**
+          * 58,000–62,999 → **50,000**
+      - name: "Defender at 23,000"
+        text: |
+          Final attack → total shield
+
+          * Below 23,000 → **0**
+          * 23,000–27,999 → **5,000**
+          * 28,000–32,999 → **10,000**
+          * 33,000–37,999 → **15,000**
+          * 38,000–42,999 → **20,000**
+          * 43,000–47,999 → **25,000**
+          * 48,000–52,999 → **30,000**
+          * 53,000–57,999 → **35,000**
+          * 58,000–62,999 → **40,000**
+          * 63,000–67,999 → **45,000**
+          * 68,000–72,999 → **50,000**
+      - name: "Other numbers"
+        text: |
+          Subtract the defender's power from the attack you want to stop.
+          If the result is negative, you already have enough power.
+          Otherwise, beat the difference by at least one point.
+
+          **Example** — A 28,000 attack against 18,000 leaves a gap of
+          10,000. An extra 10,000 would only tie. With shield in steps of
+          5,000 you need **15,000** in total.
+  - name: "Guarding before the drive check"
+    text: |
+      A 13,000 vanguard with an 8,000 boost attacks for **21,000**.
+      Your defender has 13,000. Decide what to cover when you guard,
+      before the attacker checks for triggers.
+
+      * **10,000 shield** stops the current attack.
+      * **20,000 shield** also covers one +10,000 on the attacker.
+      * **30,000 shield** also covers two such increases.
+
+      For example, with 20,000 shield you defend at 33,000. One +10,000
+      makes the attack 31,000, so it misses. Two would make it 41,000,
+      so it hits. Check the actual effects and bonuses on the cards.
+  - name: "Re-standing without the boost"
+    text: |
+      A 13,000 unit gets an 8,000 boost for this battle and a +10,000
+      bonus until the end of the turn. Its first attack reaches **31,000**.
+
+      If an ability stands just the attacker and the next attack has no
+      boost, keep the turn-long bonus. The new attack is **23,000**.
+
+      Against a 13,000 defender, 10,000 shield would tie. You need
+      **15,000** in steps of 5,000 if nothing else changes.
+  - name: "Calling the numbers over a webcam"
+    text: |
+      1. Name the attacker, the target and the boost. For example,
+         “Left rear-guard into your vanguard, 13,000 plus 8,000.”
+      2. State the total before the opponent guards. The defender can
+         confirm both numbers, for example, “20,000 shield, 33,000 total.”
+      3. Announce where each trigger bonus goes. Compare final totals.
+      4. Clear the shield and the boost after the battle. Keep bonuses
+         that still apply, including any power gained from damage triggers.
+  - name: "Rules reference"
+    text: |
+      See the battle phase in the [official first guide](https://en.cf-vanguard.com/wordpress/wp-content/uploads/vg_first_guide_v1.6.pdf#page=8).
+      Use the card text for exceptions.
